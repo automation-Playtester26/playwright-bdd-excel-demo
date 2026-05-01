@@ -1,6 +1,6 @@
 # Playwright BDD Excel Demo
 
-Created and maintained by Pratik Sarkar.
+Created and maintained by automation-Playtester26.
 
 This project demonstrates a Playwright + `playwright-bdd` automation setup where:
 
